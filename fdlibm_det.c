@@ -261,3 +261,34 @@ double fdlibm_scalbn(double x, int n)
     __HI(x) = (hx & 0x800fffff) | (k << 20);
     return x * twom54;
 }
+
+double fdlibm_sinh(double x)
+{
+    return __ieee754_sinh(x);
+}
+
+double fdlibm_cosh(double x)
+{
+    return __ieee754_cosh(x);
+}
+
+
+double fdlibm_exp(double x)
+{
+    return __ieee754_exp(x);
+}
+
+double fdlibm_log(double x)
+{
+    return __ieee754_log(x);
+}
+
+double fdlibm_log10(double x)
+{
+    return __ieee754_log10(x);
+}
+
+double fdlibm_pow(double x, double y)
+{
+    return __ieee754_pow(x, y);
+}

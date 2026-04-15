@@ -63,6 +63,13 @@ double fdlibm_tan(double x);
 double fdlibm_floor(double x);
 double fdlibm_copysign(double x, double y);
 double fdlibm_scalbn(double x, int n);
+double fdlibm_sinh(double x);
+double fdlibm_cosh(double x);
+double fdlibm_tanh(double x);
+double fdlibm_exp(double x);
+double fdlibm_log(double x);
+double fdlibm_log10(double x);
+double fdlibm_pow(double x, double y);
 
 /* ------------------------------------------------------------------ */
 /*  Internal kernel functions (used by the .c files)                   */
@@ -77,6 +84,14 @@ double __ieee754_acos(double x);
 double __ieee754_asin(double x);
 double __ieee754_atan2(double y, double x);
 double __kernel_tan(double x, double y, int iy);
+double __ieee754_exp(double x);
+double __ieee754_sinh(double x);
+double __ieee754_cosh(double x);
+double __ieee754_log(double x);
+double __ieee754_log10(double x);
+double __ieee754_pow(double x, double y);
+double __fdlibm_expm1(double x);
+double __fdlibm_log1p(double x);
 
 #ifdef __cplusplus
 }

@@ -27,5 +27,8 @@
 #define scalbn    fdlibm_scalbn
 #define copysign  fdlibm_copysign
 #define sqrt      __ieee754_sqrt
+#define tanh      fdlibm_tanh
+#define expm1     __fdlibm_expm1
+#define log1p     __fdlibm_log1p
 
 #endif /* FDLIBM_H */
