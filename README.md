@@ -15,6 +15,13 @@ Provides bit-identical results for trigonometric and math functions across Windo
 | `fdlibm_acos` | `double fdlibm_acos(double x)` |
 | `fdlibm_atan` | `double fdlibm_atan(double x)` |
 | `fdlibm_atan2` | `double fdlibm_atan2(double y, double x)` |
+| `fdlibm_sinh` | `double fdlibm_sinh(double x)` |
+| `fdlibm_cosh` | `double fdlibm_cosh(double x)` |
+| `fdlibm_tanh` | `double fdlibm_tanh(double x)` |
+| `fdlibm_exp` | `double fdlibm_exp(double x)` |
+| `fdlibm_log` | `double fdlibm_log(double x)` |
+| `fdlibm_log10` | `double fdlibm_log10(double x)` |
+| `fdlibm_pow` | `double fdlibm_pow(double x, double y)` |
 | `fdlibm_sqrt` | `double fdlibm_sqrt(double x)` |
 | `fdlibm_fabs` | `double fdlibm_fabs(double x)` |
 | `fdlibm_floor` | `double fdlibm_floor(double x)` |
